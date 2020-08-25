@@ -2,3 +2,4 @@
 |-------------------|------------------|------------------|------------------------------------------------------------------------|---------------------------------------|
 | CE-SK103          | v3 (8370)        | 3.0.6            | https://github.com/WMP/midea-ac-py/blob/support-8370/fake-cloud-wmp.py | Works good, reboot one time over 15m. |
 | OSK102            | v2               |                  | Dont needed                                                            |                                       |
+| US-OSK102         | v3               | 4.0.2            | fake-midea-cloud.py from Colin Kuebler                                 |                                       |
